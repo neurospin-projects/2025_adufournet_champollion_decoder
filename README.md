@@ -80,7 +80,7 @@ Run (inside the folder `2025_Champollion_Decoder`):
 ```bash
 python3 decoder/reconstruction/visu.py \
   -p decoder/example \
-  -s sub-1110622,sub-1150302
+  -s sub-a,sub-b
 ```
 
 ## Decoder Architecture
