@@ -1,0 +1,20 @@
+# config.yaml
+
+# Paths
+model_to_decode_path: /neurospin/dico/data/deep_folding/current/models/Champollion_V1_after_ablation/STs_left/name08-32-58_223
+dataset_folder: /neurospin/dico/data/deep_folding/current/datasets
+train_csv: ukb/full_embeddings.csv
+val_test_csv: ukb/full_embeddings.csv
+out_dir: runs/new_regions_V1
+
+# Model / training parameters
+num_cpu_workers: 10
+batch_size: 32
+loss: bce
+learning_rate: 5e-4
+num_epochs: 5
+dropout: 0.05
+save_best_model: true
+
+# for train_all_regions.py
+model_to_decode_dir: /neurospin/dico/bdrabczuk/models/Champollion_V1/canonical_corrected_26_1
